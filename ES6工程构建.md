@@ -1,12 +1,3 @@
-title: ES6项目构建
-date: 2017-08-28
-categories: DaisyXL
-tags:
-- javascript
-- ES6
-
----
-
 本文主要结合自己学习ES6的过程，说明了如何从零开始搭建一个ES6前端框架，并在大家都很关注的彩票业务中进行应用。
 
 <!-- more -->
